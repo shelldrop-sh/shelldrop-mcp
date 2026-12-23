@@ -1,0 +1,40 @@
+{
+  "name": "shelldrop-mcp",
+  "version": "1.0.1",
+  "description": "Zero-dependency MCP stdio bridge for Shell Drop: read-only SSH, Mosh, Tmux, Herdr, and iOS AI-agent terminal setup answers.",
+  "type": "module",
+  "bin": {
+    "shelldrop-mcp": "bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ssh",
+    "mosh",
+    "tmux",
+    "herdr",
+    "ios",
+    "terminal",
+    "claude-code",
+    "codex",
+    "shelldrop"
+  ],
+  "author": "Daniel Bilsborough <support@shelldrop.sh>",
+  "license": "MIT",
+  "homepage": "https://shelldrop.sh/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shelldrop-sh/shelldrop-mcp.git"
+  },
+  "bugs": {
+    "url": "https://shelldrop.sh/mcp/"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
